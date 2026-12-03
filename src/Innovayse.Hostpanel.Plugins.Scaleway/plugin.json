@@ -1,0 +1,42 @@
+{
+  "manifestVersion": 2,
+  "id": "scaleway",
+  "name": "Scaleway",
+  "version": "1.0.0",
+  "author": "Innovayse",
+  "description": "Virtual servers on Scaleway Instances: create (with an SSH key, as Scaleway sets no root password), start, stop, reboot, suspend, unsuspend, delete with the volumes, change the plan, power state, plan and image lists and server listing. Rebuild, root password reset and console sessions are not offered by the Scaleway Instance API.",
+  "type": "Provisioning",
+  "category": "Hosting / Provisioning",
+  "color": "#4f0599",
+  "tags": ["hosting", "provisioning", "virtual-server", "cloud", "scaleway"],
+  "icon": "assets/icon.png",
+  "entryPoint": "Innovayse.Hostpanel.Plugins.Scaleway.Application.ScalewayProvisioningProvider",
+  "sdkVersion": "1.0",
+  "sdkPackageVersion": "3.19.0",
+  "license": "Proprietary",
+  "minHostVersion": "0.12.0",
+  "permissions": [],
+  "documentationUrl": "https://github.com/innovayse/hostpanel-scaleway#readme",
+  "supportUrl": "https://github.com/innovayse/hostpanel-scaleway/issues",
+  "showInIntegrations": true,
+  "integrationsCategory": "Provisioning",
+  "capabilities": [
+    "virtualServer",
+    "virtualServerList",
+    "virtualServerSshKeyRequired"
+  ],
+  "serverModules": [
+    "scaleway"
+  ],
+  "serverAccountIdLabel": "Project ID",
+  "settings": [
+    {
+      "key": "zone",
+      "label": "Zone",
+      "type": "text",
+      "required": true,
+      "description": "The Scaleway zone new servers are created in and the plans and images are read from, for example fr-par-1. Lower case, in the form xx-xxx-N.",
+      "placeholder": "fr-par-1"
+    }
+  ]
+}
