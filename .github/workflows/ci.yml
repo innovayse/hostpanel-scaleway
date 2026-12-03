@@ -58,15 +58,10 @@ jobs:
           cp CHANGELOG.md dist/scaleway/
           mkdir -p dist/scaleway/assets
           cp "$PROJECT_DIR/assets/icon.png" dist/scaleway/assets/
-          # Listing screenshots are optional until the first ones are made; when the folder holds any, they ship.
-          shots=0
-          if ls screenshots/*.webp >/dev/null 2>&1; then
-            mkdir -p dist/scaleway/screenshots
-            cp screenshots/*.webp dist/scaleway/screenshots/
-            shots=$(ls screenshots/*.webp | wc -l)
-          fi
+          mkdir -p dist/scaleway/screenshots
+          cp screenshots/*.webp dist/scaleway/screenshots/
           count=$(find dist/scaleway -type f | wc -l)
-          if [ "$count" -ne "$((4 + shots))" ]; then
+          if [ "$count" -ne "$((4 + $(ls screenshots/*.webp | wc -l)))" ]; then
             echo "Expected the assembly, the manifest, the changelog, the icon and the screenshots only, found $count files."
             exit 1
           fi

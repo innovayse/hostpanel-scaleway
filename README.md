@@ -123,7 +123,14 @@ Read `rules/` before changing anything. Releases are described in `rules/plugin.
 
 ## Brand assets
 
-The listing tests expect `src/Innovayse.Hostpanel.Plugins.Scaleway/assets/icon.png` (the official square app icon),
-`screenshots/scaleway-cover.webp` with its source `design/scaleway-cover.svg`, and the screenshots with their sources.
-They are not in the repository yet and must be added from the owner's brand resources before the first release. The
-Scaleway name and logo belong to their owner and are used only to identify the integration.
+The Scaleway name and logo belong to their owner and are used here only to identify the integration. The logo and the
+square app icon are the files the vendor serves from its own website https://www.scaleway.com/, taken unaltered:
+
+- https://www.scaleway.com/_next/static/media/logo.364z9575fph9v.svg (the white logo, shown unaltered in the pictures on a dark ground)
+- https://www.scaleway.com/favicon/website/favicon.svg (the official app icon mark, rendered unaltered to a 512 by 512 PNG with a transparent ground as `assets/icon.png`)
+
+- `src/Innovayse.Hostpanel.Plugins.Scaleway/assets/icon.png` is the official square app icon.
+- The cover and the screenshots in `screenshots/` are mock-ups of this plugin's own Hostpanel screens, drawn in the
+  editable SVG sources in `design/` and rendered to 1600 by 1000 WebP. They show the official logo in the header and are
+  not copies of the vendor's site.
+
